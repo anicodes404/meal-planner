@@ -1,10 +1,10 @@
-# Recipe Planner
+# Meal Planner
 
 A family recipe management and meal planning application designed to make saving recipes, organizing meals, and planning weekly dinners easier.
 
 ## Overview
 
-Recipe Planner is a web application designed to provide families with a centralized place to store recipes and organize weekly dinner plans.
+Meal Planner is a web application designed to provide families with a centralized place to store recipes and organize weekly dinner plans.
 
 The goal is to build a simple, accessible application that allows users to save recipes from websites or enter them manually, organize their recipe collections, generate weekly meal plans, and create grocery shopping lists based on planned meals.
 
@@ -40,7 +40,7 @@ This project is being developed incrementally, starting with the core recipe man
 ## Project Structure
 
 ```text
-recipe-planner/
+meal-planner/
 │
 ├── backend/
 │   ├── app/
@@ -81,7 +81,7 @@ The following software is required to run the application locally:
 
 ```bash
 git clone <your-repository-url>
-cd recipe-planner
+cd meal-planner
 ```
 
 ### 2. Start PostgreSQL
@@ -104,8 +104,8 @@ The PostgreSQL database is configured with the following local development setti
 
 | Setting | Value |
 |---|---|
-| Database | recipe_planner |
-| Username | recipe_user |
+| Database | meal_planner |
+| Username | meal_user |
 | Password | local_dev_password |
 | Host | localhost |
 | Port | 5432 |
@@ -199,6 +199,6 @@ Development is organized into incremental milestones.
 - [x] Initialize FastAPI backend
 - [x] Create initial API endpoints
 - [x] Initialize React frontend
-- [ ] Connect FastAPI to PostgreSQL
+- [x] Connect FastAPI to PostgreSQL
 - [ ] Configure SQLAlchemy and Alembic
 - [ ] Implement recipe
